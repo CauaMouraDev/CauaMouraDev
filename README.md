@@ -15,6 +15,8 @@
 <p align="center">
   <a href="mailto:cauaalmeidamoura@gmail.com"><img src="https://img.shields.io/badge/Email-cauaalmeidamoura@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
   <a href="https://instagram.com/_caualmeida_"><img src="https://img.shields.io/badge/-@_caualmeida_-E4405F?style=flat-square&logo=instagram&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/cau%C3%A3-almeida-moura-08a48b368"><img src="https://img.shields.io/badge/LinkedIn-Cau%C3%A3%20Almeida%20Moura-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <a href="https://caua-s-portifolio.vercel.app"><img src="https://img.shields.io/badge/Portf%C3%B3lio-caua--s--portifolio.vercel.app-4AE3D6?style=flat-square&logo=vercel&logoColor=white" /></a>
 </p>
 
 ---
